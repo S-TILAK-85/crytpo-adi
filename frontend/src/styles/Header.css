@@ -1,0 +1,132 @@
+.header {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 24px 32px;
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.header-title {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-icon {
+  width: 32px;
+  height: 32px;
+  stroke: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.header-title h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.header-title p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.header-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-fast);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge:hover {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+.badge-icon {
+  width: 14px;
+  height: 14px;
+  stroke: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.badge-aes {
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+.badge-sha {
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.badge-sha .badge-icon {
+  stroke: var(--success);
+}
+
+.badge-forward {
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.badge-forward .badge-icon {
+  stroke: var(--warning);
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 16px;
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .header-title h1 {
+    font-size: 1.25rem;
+  }
+
+  .header-badges {
+    width: 100%;
+  }
+
+  .badge {
+    padding: 6px 10px;
+    font-size: 0.7rem;
+  }
+}
